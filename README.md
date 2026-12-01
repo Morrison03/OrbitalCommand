@@ -1,4 +1,4 @@
-# 🛰️ Orbital Command
+# Orbital Command
 
 **An interactive Android satellite mission-control simulator built with Kotlin and Jetpack Compose.**
 
@@ -7,7 +7,7 @@ Orbital Command brings satellite monitoring, fault response, and robotic servici
 > **Project status:** Active development / portfolio project. Satellite telemetry, orbital motion, faults, and repair scenarios are simulated; the app is not connected to operational spacecraft.
 
 <!-- HERO IMAGE: Replace this entire blockquote after adding docs/media/screenshots/fleet-dashboard.png. -->
-> **📸 HERO SCREENSHOT — Fleet dashboard**  
+> ** HERO SCREENSHOT — Fleet dashboard**  
 > *Space reserved for the main app screenshot.*  
 > `docs/media/screenshots/fleet-dashboard.png`
 
@@ -41,58 +41,58 @@ Orbital Command explores what a touch-first satellite operations console could l
 ### 1. Satellite Monitoring
 
 <!-- SCREENSHOT 01 -->
-> **📸 SCREENSHOT — Satellite telemetry and diagnostics**  
+> ** SCREENSHOT — Satellite telemetry and diagnostics**  
 > *Space reserved for live telemetry, the selected satellite, and subsystem health.*  
 > `docs/media/screenshots/satellite-telemetry.png`
 
 <!-- SCREENSHOT 02 -->
-> **📸 SCREENSHOT — Interactive 3D satellite**  
+> ** SCREENSHOT — Interactive 3D satellite**  
 > *Space reserved for the satellite model in the Fleet view.*  
 > `docs/media/screenshots/interactive-satellite.png`
 
 ### 2. Faults and Mission Alerts
 
 <!-- SCREENSHOT 03 -->
-> **📸 SCREENSHOT — Active fault and Mission Alerts**  
+> ** SCREENSHOT — Active fault and Mission Alerts**  
 > *Space reserved for an active fault, alert severity, and the Inspect control.*  
 > `docs/media/screenshots/mission-alerts.png`
 
 <!-- SCREENSHOT 04 -->
-> **📸 SCREENSHOT — Android fault notification**  
+> ** SCREENSHOT — Android fault notification**  
 > *Space reserved for a notification received on an Android device.*  
 > `docs/media/screenshots/fault-notification.png`
 
 ### 3. Repair and Servicing Operations
 
 <!-- SCREENSHOT 05 -->
-> **📸 SCREENSHOT — Operations overview**  
+> ** SCREENSHOT — Operations overview**  
 > *Space reserved for work orders and servicing controls.*  
 > `docs/media/screenshots/operations-overview.png`
 
 <!-- SCREENSHOT 06 -->
-> **📸 SCREENSHOT — SERVICER-01 docked**  
+> ** SCREENSHOT — SERVICER-01 docked**  
 > *Space reserved for the secured rail grip and docked satellite model.*  
 > `docs/media/screenshots/servicer-docked.png`
 
 <!-- SCREENSHOT 07 -->
-> **📸 SCREENSHOT — SERVICER-01 POV**  
+> ** SCREENSHOT — SERVICER-01 POV**  
 > *Space reserved for the onboard camera, robotic arms, selected tool, and status readout.*  
 > `docs/media/screenshots/servicer-pov.png`
 
 <!-- SCREENSHOT 08 -->
-> **📸 SCREENSHOT — Component repair**  
+> ** SCREENSHOT — Component repair**  
 > *Space reserved for a service-panel or solar-array repair in progress.*  
 > `docs/media/screenshots/component-repair.png`
 
 ### 4. Mission History and Simulation Controls
 
 <!-- SCREENSHOT 09 -->
-> **📸 SCREENSHOT — Mission History**  
+> ** SCREENSHOT — Mission History**  
 > *Space reserved for fault, communication, and repair event history.*  
 > `docs/media/screenshots/mission-history.png`
 
 <!-- SCREENSHOT 10 -->
-> **📸 SCREENSHOT — Pause / Resume Simulation**  
+> ** SCREENSHOT — Pause / Resume Simulation**  
 > *Space reserved for the simulation controls and elapsed mission clock.*  
 > `docs/media/screenshots/simulation-controls.png`
 
@@ -101,32 +101,32 @@ Orbital Command explores what a touch-first satellite operations console could l
 Short GIFs can be embedded directly in a GitHub README. Longer MP4 recordings are better linked as videos to avoid an overly large repository.
 
 <!-- DEMO 01 -->
-> **🎥 DEMO — Live telemetry and satellite interaction**  
+> ** DEMO — Live telemetry and satellite interaction**  
 > *Space reserved for a short recording of telemetry updates, satellite selection, and touch rotation.*  
 > `docs/media/demos/telemetry-and-3d.gif`
 
 <!-- DEMO 02 -->
-> **🎥 DEMO — Fault detection and Inspect navigation**  
+> ** DEMO — Fault detection and Inspect navigation**  
 > *Space reserved for triggering a fault, viewing an alert, and opening the appropriate page.*  
 > `docs/media/demos/fault-alert-navigation.gif`
 
 <!-- DEMO 03 -->
-> **🎥 DEMO — SERVICER-01 approach and docking**  
+> ** DEMO — SERVICER-01 approach and docking**  
 > *Space reserved for approach, rail grip, and docked POV.*  
 > `docs/media/demos/servicer-docking.gif`
 
 <!-- DEMO 04 -->
-> **🎥 DEMO — Robotic component repair**  
+> ** DEMO — Robotic component repair**  
 > *Space reserved for tool selection, arm movement, component removal or replacement, and repair confirmation.*  
 > `docs/media/demos/component-repair.gif`
 
 <!-- DEMO 05 -->
-> **🎥 DEMO — Communication loss and recovery**  
+> ** DEMO — Communication loss and recovery**  
 > *Space reserved for a link outage, frozen readings, and restored telemetry.*  
 > `docs/media/demos/link-recovery.gif`
 
 <!-- DEMO 06 -->
-> **🎥 DEMO — Mission restoration and Pause / Resume**  
+> ** DEMO — Mission restoration and Pause / Resume**  
 > *Space reserved for closing and reopening a docked mission, restoring the POV, and confirming paused time stays frozen.*  
 > `docs/media/demos/state-restoration.gif`
 
